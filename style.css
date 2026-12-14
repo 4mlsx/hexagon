@@ -46,32 +46,12 @@ body {
   background-color: black;
   display: flex;
   height: 100vh;
+  height: 100dvh;
   justify-content: center;
   overflow: hidden;
   margin: 0;
 }
 
-h1 {
-  font-family: 'JetBrains Mono', sans-serif;
-  position: fixed;
-  bottom: 0;
-  left: 50%;
-  font-size: 15px;
-  font-weight: 100;
-  white-space: nowrap;
-  transform: translateX(-50%);
-}
-
-#instagram {
-  color: inherit;
-  text-decoration: underline;
-}
-
-#instagram:hover,
-#instagram:visited {
-  color: inherit;
-  text-decoration: underline;
-}
 
 
 
@@ -88,7 +68,7 @@ h1 {
   border-left: 0;
   border-right: calc(1em * var(--radius)) solid currentColor;
   content: "";
-  height: var(--Radius);
+  height: calc(var(--Radius) * 1em);
   position: relative;
   left: 0.5px;
 }
@@ -98,7 +78,7 @@ h1 {
   border-left: calc(1em * var(--radius)) solid currentColor;
   border-right: 0;
   content: "";
-  height: var(--Radius);
+  height: calc(var(--Radius) * 1em);
   position: relative;
   left: -0.5px;
 }
